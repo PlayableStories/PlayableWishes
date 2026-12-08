@@ -36,6 +36,10 @@ Leave `index.html`, `shell.js`, `style.css` and `make-link.html` alone. They're 
 
 Keep it short: about 1–2 minutes to play, tap only, works on a phone.
 
+## Using an AI coding agent
+
+The rules for AI coding agents live in `AGENTS.md`: which files to edit, the game contract, and how to test. Claude Code reads them through `CLAUDE.md`.
+
 ## Testing it
 
 Open `index.html` in a browser. To see a personalised card, add this to the end of the address:
@@ -45,6 +49,14 @@ Open `index.html` in a browser. To see a personalised card, add this to the end 
 ```
 
 Or open `make-link.html`, fill in the form and copy the link.
+
+If your game loads files from `assets/`, or something doesn't work when opened straight from the folder, run a small local server instead:
+
+```
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000/?to=Sam&from=Ali
 
 ## Sending it
 
