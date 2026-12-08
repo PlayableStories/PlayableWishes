@@ -1,75 +1,98 @@
 # PlayableWishes
 
-https://playablestories.github.io/PlayableWishes/
+**Make a Christmas card that's a little game, and point the people
+you love towards a charity you care about.**
 
-A digital Christmas card that is a small game. The recipient opens a white envelope, reads your message, plays your game, and at the end finds the charity you chose, with a link to its own donation page.
+[Open the sample card](https://playablestories.github.io/PlayableWishes/) ·
+[See an example game](https://playablestories.github.io/PlayableWishes/examples/light-the-tree/)
 
-The envelope is already built. **Your job is the game inside it.**
+Whoever you send it to opens a white envelope, reads your message
+and plays your game. At the end, they find the charity you chose.
+The envelope is already made. You make the game inside it.
 
-## Before you code: three questions
+No coding experience needed. You describe your idea, and an AI
+helper builds it with you.
 
-1. **Which charity?** Pick one you care about.
-2. **What should the person playing feel?** One word or a short phrase.
-3. **Which Christmas ritual is one swap away from that feeling?** Wrapping, unwrapping, decorating a tree, an advent calendar, pulling a cracker, filling a stocking, setting a table… change one thing about it so it carries your charity's story.
+## 1. Think first (10 minutes, pen and paper)
 
-Sketch it on paper before you prompt.
+- **Which charity?** Pick one you care about.
+- **What should the person playing feel?** One word is enough.
+- **Which Christmas ritual is one small change away from that
+  feeling?** Wrapping, unwrapping, decorating a tree, an advent
+  calendar, pulling a cracker, filling a stocking, setting the
+  table… change one thing about it so it tells your charity's story.
 
-## The two files you change
+Draw a quick sketch of what the player sees and taps.
 
-| File | What it is |
-|---|---|
-| `card.config.js` | Charity name, donation link, why it matters, default message, colours |
-| `game.js` | The game. Right now it's a blank placeholder. |
+## 2. Make your own copy
 
-Leave `index.html`, `shell.js`, `style.css` and `make-link.html` alone. They're the envelope.
+1. Sign in to GitHub (or make a free account at github.com).
+2. On this page, click the green **Use this template** button
+   (top right, next to **Code**), then **Create a new repository**.
+3. Give it a name, such as `wish-bookshop`. Keep it **Public**.
+   Click **Create repository**.
 
-### The one rule for your game
+## 3. Switch on your card's web address
 
-`game.js` must keep a function called `startGame(stage, cardComplete)`:
+1. In your new copy, go to **Settings**, then **Pages** (left side).
+2. Under **Branch**, choose **main** and **/ (root)**, then **Save**.
+3. Wait a minute or two and refresh. Your card's address appears at
+   the top. It looks like
+   `https://your-name.github.io/wish-bookshop/`
 
-- draw your game **inside `stage`**
-- call **`cardComplete()`** when the player reaches the end
+## 4. Build your game with an AI helper
 
-For a small working example, play [Light the Tree](https://playablestories.github.io/PlayableWishes/examples/light-the-tree/) and read its code in `examples/light-the-tree/game.js`.
+Open your copy in an AI coding tool, for example:
 
-### A prompt to start with
+- **Claude Code on the web:** go to claude.ai/code, connect GitHub
+  if it asks, and choose your copy.
+- **Replit:** create a new app, choose **Import from GitHub**, paste
+  your copy's address, and use **Agent**.
 
-> Replace the game in game.js with [your game idea]. Keep the function startGame(stage, cardComplete). Draw everything inside stage, make it work with taps on a phone, and call cardComplete() when the game ends. Don't change any other file.
+Then tell it your idea. You can start with this:
 
-Keep it short: about 1–2 minutes to play, tap only, works on a phone.
+> I'm making a Christmas card game for [charity]. When people play
+> it, I want them to feel [feeling]. The game is like [Christmas
+> ritual], except [your change]. It ends when [ending]. Please talk
+> it through with me first, then build the smallest playable
+> version.
 
-## Using an AI coding agent
+The helper already knows the rules of this project, so you can just
+talk to it in plain words.
 
-The rules for AI coding agents live in `AGENTS.md`: which files to edit, the game contract, and how to test. Claude Code reads them through `CLAUDE.md`.
+## 5. Play it, then change it
 
-## Testing it
+Play your game. Ask for changes the way you'd say them to a friend:
+"make the books bigger", "make it a bit slower", "add a gentle sound
+when you get one right". Small steps work best.
 
-Open `index.html` in a browser. To see a personalised card, add this to the end of the address:
+Then ask it to add your charity:
 
-```
-?to=Sam&from=Ali&msg=Merry%20Christmas
-```
+> Set my charity to [name], with the donation page [link] and this
+> sentence about why it matters: [one or two sentences].
 
-Or open `make-link.html`, fill in the form and copy the link.
+## 6. Save it to your card
 
-If your game loads files from `assets/`, or something doesn't work when opened straight from the folder, run a small local server instead:
+- **Claude Code on the web:** it saves your work as a *pull request*.
+  Open it on GitHub and click **Merge pull request**.
+- **Replit:** ask Agent to push your changes to GitHub.
 
-```
-python3 -m http.server 8000
-```
+After a minute or two, open your card's address from step 3 to play
+it for real. Try it on your phone too.
 
-Then open http://localhost:8000/?to=Sam&from=Ali
+## 7. Send it
 
-## Sending it
-
-Host the folder anywhere that serves plain web files, such as **Replit** (Deploy) or **GitHub Pages**. Then use `make-link.html` to make one link per person.
-
-itch.io isn't recommended for this one, because the personalised part of the link may get lost inside itch's embed.
-
-## About the donation
-
-The card never handles money. It only links to the charity's **own** donation page. Put that address in `card.config.js` as `charity.url`.
+Open your card's address with `make-link.html` on the end, e.g.
+`https://your-name.github.io/wish-bookshop/make-link.html`
+Type who it's for, copy the link and send it.
 
 ## Didn't finish tonight?
 
-That's fine. Your game only has to work for one person: the one you send it to. Keep going at home, and share your link with the group when it's ready.
+That's fine. Your game only has to work for one person: the one you
+send it to. Keep going at home, and share your link with the group
+when it's ready.
+
+---
+
+Comfortable with code? See [TECHNICAL.md](TECHNICAL.md) for the game
+contract, testing and hosting details.
