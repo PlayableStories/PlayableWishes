@@ -30,6 +30,8 @@ Leave `index.html`, `shell.js`, `style.css` and `make-link.html` alone. They're 
 - draw your game **inside `stage`**
 - call **`cardComplete()`** when the player reaches the end
 
+For a small working example, play [Light the Tree](https://playablestories.github.io/PlayableWishes/examples/light-the-tree/) and read its code in `examples/light-the-tree/game.js`.
+
 ### A prompt to start with
 
 > Replace the game in game.js with [your game idea]. Keep the function startGame(stage, cardComplete). Draw everything inside stage, make it work with taps on a phone, and call cardComplete() when the game ends. Don't change any other file.

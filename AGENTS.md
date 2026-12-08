@@ -22,6 +22,8 @@ game.js must define a global function startGame(stage, cardComplete).
 - Put the game's CSS in a <style> element appended to stage, with
   class names prefixed so nothing leaks.
 
+For a working example, read examples/light-the-tree/game.js.
+
 ## Constraints
 - No build step: no npm, bundlers, frameworks or TypeScript.
   The site is served as plain files on GitHub Pages.
