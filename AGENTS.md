@@ -10,7 +10,8 @@ game inside it.
 - assets/: images, sounds, fonts the game uses
 
 Do not edit index.html, shell.js, style.css or make-link.html
-unless the person explicitly asks.
+unless the person explicitly asks. The one exception: you may add a
+library's <script> tag to index.html, as described under Constraints.
 
 ## The contract
 game.js must define a global function startGame(stage, cardComplete).
@@ -49,3 +50,6 @@ For a working example, read examples/light-the-tree/game.js.
 Before writing code, agree with the person on: the charity, the
 feeling the player should have, the mechanic, and how the game ends.
 Build the smallest playable version first, then improve it.
+The person may not be technical. Explain what you're doing in plain
+words, and when you've finished, tell them how to save their work
+(merge the pull request, or push to main).
