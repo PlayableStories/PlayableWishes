@@ -31,7 +31,7 @@ window.CARD = {
     ink: "#1f1f1f"       // writing on paper
   },
 
-  // Link to the template people can fork to make their own card. Leave "" to hide the button.
+  // Link to the template people can fork to make their own card. Leave "" to hide the link.
   templateUrl: "https://github.com/PlayableStories/PlayableWishes",
 
   // Small credit line on the last screen. Leave text "" to hide it.
