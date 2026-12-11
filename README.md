@@ -71,6 +71,9 @@ Then ask it to add your charity:
 > Set my charity to [name], with the donation page [link] and this
 > sentence about why it matters: [one or two sentences].
 
+If the button should say something other than "Give to [name]", such
+as "Buy a book", ask for that too.
+
 ## 6. Save it to your card
 
 - **Claude Code on the web:** it saves your work as a *pull request*.
@@ -85,6 +88,13 @@ it for real. Try it on your phone too.
 Open your card's address with `make-link.html` on the end, e.g.
 `https://your-name.github.io/wish-bookshop/make-link.html`
 Type who it's for, copy the link and send it.
+
+When the link is shared on WhatsApp or social media, it shows a little
+preview: a picture, a title and a line of text. To make it yours, ask
+your AI helper:
+
+> Make a link preview for my card, with a picture of my game, for my
+> card's address [your address from step 3].
 
 ## Didn't finish tonight?
 

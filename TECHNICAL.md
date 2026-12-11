@@ -6,11 +6,11 @@ How the card is put together, how to test it and how to host it. For the friendl
 
 | File | What it is |
 |---|---|
-| `card.config.js` | Charity name, donation link, why it matters, default message, colours |
+| `card.config.js` | Charity name, donation link, why it matters, button text and small print, default message, colours |
 | `game.js` | The game. Right now it's a blank placeholder. |
-| `assets/` | Your own images, sounds and fonts; refer to them as `assets/filename` |
+| `assets/` | Your own images, sounds and fonts; refer to them as `assets/filename`. `assets/preview.jpg` is the link-preview picture. |
 
-Leave `index.html`, `shell.js`, `style.css` and `make-link.html` alone. They're the envelope.
+Leave `index.html`, `shell.js`, `style.css` and `make-link.html` alone. They're the envelope. The one exception is the link-preview tags at the top of `index.html` and `make-link.html` (see below).
 
 ## The one rule for your game
 
@@ -56,6 +56,20 @@ Host the folder anywhere that serves plain web files, such as **Replit** (Deploy
 
 itch.io isn't recommended for this one, because the personalised part of the link may get lost inside itch's embed.
 
+## Link previews
+
+When the card's link is shared on WhatsApp, iMessage, Facebook, X, LinkedIn or Slack, those apps show a preview made from the Open Graph and Twitter Card tags in the `<head>` of `index.html` and `make-link.html`. They're marked with a `LINK PREVIEW` comment.
+
+- Change `og:url` to your card's address, and the title and description to your own words.
+- Replace `assets/preview.jpg` with your own picture: 1200 × 630 pixels, ideally under 300 KB so WhatsApp shows it reliably. A screenshot of your game works well.
+- `og:image` and `twitter:image` must be full `https://` addresses, e.g. `https://your-name.github.io/wish-bookshop/assets/preview.jpg`.
+
+These tags have to be written into the HTML, because the apps don't run JavaScript, so they can't come from `card.config.js`. Every link to the card shares the same preview, without the person's name.
+
+Apps cache previews. To refresh one, paste the link into [Facebook's Sharing Debugger](https://developers.facebook.com/tools/debug/) and press **Scrape Again**.
+
 ## About the donation
 
 The card never handles money. It only links to the charity's **own** donation page. Put that address in `card.config.js` as `charity.url`.
+
+The button says "Give to [name]", with "Opens the charity's own donation page. Giving is entirely up to you." underneath. To change either, for example to "Buy a book" for a bookshop's campaign, set `charity.button` and `charity.note`.

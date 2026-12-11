@@ -8,7 +8,11 @@ window.CARD = {
   charity: {
     name: "Your charity's name",
     url: "",
-    why: "One or two sentences on why this charity matters to you."
+    why: "One or two sentences on why this charity matters to you.",
+    // Optional: the button's text (e.g. "Buy a book") and the small print under it.
+    // Leave "" for "Give to <name>" and "Opens the charity's own donation page…".
+    button: "",
+    note: ""
   },
 
   // Used when the link doesn't say who the card is to / from.
