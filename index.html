@@ -4,6 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Christmas Game Card</title>
+<!-- LINK PREVIEW: what WhatsApp, iMessage and social media show when the link is shared.
+     Change the address, words and picture to your card's own (the picture must be a full https:// address).
+     See "Link previews" in TECHNICAL.md. -->
+<meta name="description" content="A little game instead of a card. Play it to the end: there's something waiting for you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://playablestories.github.io/PlayableWishes/">
+<meta property="og:title" content="A Christmas card for you">
+<meta property="og:description" content="A little game instead of a card. Play it to the end: there's something waiting for you.">
+<meta property="og:image" content="https://playablestories.github.io/PlayableWishes/assets/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A white envelope with a red wax seal on a pine-green table">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Christmas card for you">
+<meta name="twitter:description" content="A little game instead of a card. Play it to the end: there's something waiting for you.">
+<meta name="twitter:image" content="https://playablestories.github.io/PlayableWishes/assets/preview.jpg">
 <meta name="claude:search" content="A forkable digital Christmas card template: a white envelope with a wax seal opens to a handwritten message, then a small browser game, then a thank-you screen pointing to the sender's chosen charity. The game inside is a blank placeholder meant to be replaced in a vibe coding workshop. Like an e-card or a playable greeting card.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,13 +68,13 @@
     <p class="why" data-why></p>
     <a class="btn full" id="donate" href="#" target="_blank" rel="noopener">Give to the charity</a>
     <p class="note" id="nolink" hidden>No donation link yet. Add your charity's own donation page as <b>url</b> in card.config.js.</p>
-    <p class="small" style="margin-top:10px">Opens the charity's own donation page. Giving is entirely up to you.</p>
+    <p class="small" id="donate-note" style="margin-top:10px">Opens the charity's own donation page. Giving is entirely up to you.</p>
     <div class="row">
       <button class="btn ghost" id="again" type="button">Play again</button>
-      <a class="btn ghost" id="mine" href="#" target="_blank" rel="noopener">Make your own card</a>
+      <a class="btn ghost" href="make-link.html">Send this card to a friend</a>
     </div>
     <div class="foot">
-      <a class="link" href="make-link.html">Send this card to someone</a>
+      <a class="link" id="mine" href="#" target="_blank" rel="noopener">Make your own card</a>
       <a class="link small" id="credit" target="_blank" rel="noopener"></a>
     </div>
   </article>

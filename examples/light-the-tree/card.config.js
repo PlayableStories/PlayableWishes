@@ -8,7 +8,11 @@ window.CARD = {
   charity: {
     name: "Example charity",
     url: "",
-    why: "One or two sentences on why this charity matters to you."
+    why: "One or two sentences on why this charity matters to you.",
+    // Optional: the button's text (e.g. "Buy a book") and the small print under it.
+    // Leave "" for "Give to <name>" and "Opens the charity's own donation page…".
+    button: "",
+    note: ""
   },
 
   // Used when the link doesn't say who the card is to / from.
@@ -27,7 +31,7 @@ window.CARD = {
     ink: "#1f1f1f"       // writing on paper
   },
 
-  // Link to the template people can fork to make their own card. Leave "" to hide the button.
+  // Link to the template people can fork to make their own card. Leave "" to hide the link.
   templateUrl: "https://github.com/PlayableStories/PlayableWishes",
 
   // Small credit line on the last screen. Leave text "" to hide it.

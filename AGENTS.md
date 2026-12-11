@@ -6,12 +6,16 @@ game inside it.
 
 ## Only edit these
 - game.js: the game
-- card.config.js: charity, message, colours
-- assets/: images, sounds, fonts the game uses
+- card.config.js: charity (including the button text and small
+  print: charity.button, charity.note), message, colours
+- assets/: images, sounds, fonts the game uses, and preview.jpg,
+  the link-preview picture
 
 Do not edit index.html, shell.js, style.css or make-link.html
-unless the person explicitly asks. The one exception: you may add a
-library's <script> tag to index.html, as described under Constraints.
+unless the person explicitly asks. Two exceptions: you may add a
+library's <script> tag to index.html, as described under Constraints,
+and you may change the link-preview tags (marked LINK PREVIEW) at the
+top of index.html and make-link.html, as described in TECHNICAL.md.
 
 ## The contract
 game.js must define a global function startGame(stage, cardComplete).
