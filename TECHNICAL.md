@@ -23,6 +23,8 @@ Keep it short: about 1–2 minutes to play, tap only, works on a phone.
 
 For a small working example, play [Light the Tree](https://playablestories.github.io/PlayableWishes/examples/light-the-tree/) and read its code in `examples/light-the-tree/game.js`.
 
+For a richer one, play [Tidy the Shelf](https://playablestories.github.io/PlayableWishes/examples/tidy-the-shelf/), made for The People's Letters bookshop. It has tap-to-pick-up controls, a shop that guesses how you sorted the shelf using plain rules (no AI), decorations drawn in CSS, and a custom button set with `charity.button` / `charity.note`. Its code is in `examples/tidy-the-shelf/`.
+
 The full rules for AI coding agents live in `AGENTS.md`: which files to edit, the game contract, and how to test. Claude Code reads them through `CLAUDE.md`.
 
 ## Testing it

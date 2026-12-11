@@ -28,6 +28,8 @@ game.js must define a global function startGame(stage, cardComplete).
   class names prefixed so nothing leaks.
 
 For a working example, read examples/light-the-tree/game.js.
+For a richer one (tap-to-move, scoring rules, decorations), read
+examples/tidy-the-shelf/game.js.
 
 ## Constraints
 - No build step: no npm, bundlers, frameworks or TypeScript.

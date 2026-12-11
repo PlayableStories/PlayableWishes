@@ -4,7 +4,8 @@
 you love towards a charity you care about.**
 
 [Open the sample card](https://playablestories.github.io/PlayableWishes/) ·
-[See an example game](https://playablestories.github.io/PlayableWishes/examples/light-the-tree/)
+Example games: [Light the Tree](https://playablestories.github.io/PlayableWishes/examples/light-the-tree/) ·
+[Tidy the Shelf](https://playablestories.github.io/PlayableWishes/examples/tidy-the-shelf/)
 
 Whoever you send it to opens a white envelope, reads your message
 and plays your game. At the end, they find the charity you chose.
